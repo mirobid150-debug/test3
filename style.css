@@ -1,0 +1,73 @@
+*/ {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #44c248;
+  color: white;
+  text-align: center;
+  padding: 1px 20px;
+}
+
+.logo {
+  width: 150px;
+  margin: 10px 0;
+}
+
+.header-text {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.contact {
+  padding: 10px;
+  background: #f5f5f5;
+}
+
+.contact input, .contact textarea {
+  width: 33%;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.contact button {
+  background-color: #44c248;
+  color: white;
+  border: none;
+  padding: 5px 40px;
+}
+
+.Rasm {
+  padding: 20px;
+}
+
+.jamoa {
+  width: 100%;
+  max-width: 500px;
+  display: block;
+  margin-bottom: 20px;
+  border-radius: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.map {
+  padding: 20px;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+}
